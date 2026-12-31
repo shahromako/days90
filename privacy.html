@@ -10,14 +10,15 @@
 <main>
 <p><a href="./">90 дней</a></p>
 <h1>Политика конфиденциальности</h1>
-<p>Действует с 30/12/2026. <a href="#en" lang="en">English version</a></p>
+<p>Действует с 31/12/2026. <a href="#en" lang="en">English version</a></p>
 <h2>Коротко</h2>
-<p>Записи хранятся в вашем телефоне. Если вы сами подключите Google Диск, их копия будет храниться ещё и там. У разработчика нет своего сервера, и ваших записей разработчик не получает.</p>
+<p>Записи хранятся в вашем телефоне. Если вы сами подключите Google Диск, их копия будет храниться ещё и там. Если вы сами включите голосовой ввод, запись вашего голоса будет уходить в Google Gemini с вашим ключом. У разработчика нет своего сервера, и ваших записей разработчик не получает.</p>
 <h2>Что хранится в телефоне</h2>
 <ul>
 <li>всё, что вы пишете в ежедневнике: цели, задачи, итоги, благодарности, черновики</li>
 <li>настройки напоминаний</li>
 <li>если подключён Google Диск: адрес вашего аккаунта, время последней копии и последняя ошибка</li>
+<li>если включён голосовой ввод: ваш ключ Gemini в зашифрованном виде, «Свои правила» и запись голоса, пока вы её не разобрали или не удалили. В копию на Диске они не попадают</li>
 </ul>
 <h2>Что приложение получает от Google</h2>
 <p>Только если вы вошли и дали доступ:</p>
@@ -28,8 +29,27 @@
 <h2>Для чего это нужно</h2>
 <p>Чтобы сохранять копию всех записей в папку «90&nbsp;дней» на вашем Диске и возвращать записи из копии. Копия уходит не чаще раза в день, если записи менялись, а также когда вы нажимаете кнопку, входите в Google или возвращаете записи. Хранятся последние 30 копий, более старые приложение удаляет.</p>
 <p>Копии не зашифрованы самим приложением: их защищает ваш аккаунт Google. Передаются они по защищённому соединению.</p>
+<h2>Голосовой ввод и микрофон</h2>
+<p>Голосовой ввод выключен, пока вы не вставите свой ключ Google Gemini. Без него приложение не просит доступ к микрофону.</p>
+<p>Микрофон работает, только пока открыта панель «Слушаю», не дольше двух минут за раз. Если вы ушли из приложения, запись останавливается. Запись уходит в Google, когда вы нажимаете «Готово», «Отправить» или «Повторить».</p>
+<p>Вместе с голосом в Google Gemini отправляются:</p>
+<ul>
+<li>дата и число свободных мест на сегодня и завтра</li>
+<li>названия ваших целей; это можно выключить</li>
+<li>«Свои правила», если вы их написали</li>
+<li>постоянное указание, как раскладывать записи; личного в нём нет</li>
+</ul>
+<p>Задачи, входящие, черновики, благодарности и итоги не отправляются. Точный список виден в приложении: «Голосовой ввод», «Посмотреть, что отправляется». Когда вы вставляете ключ, приложение проверяет его коротким вопросом без ваших данных.</p>
+<p>Запись голоса стирается из телефона, когда вы добавили список или нажали «Удалить запись».</p>
+<p>Что Google делает с отправленным, зависит от вашего ключа и страны:</p>
+<ul>
+<li>с бесплатным ключом Google может использовать отправленное и ответы, чтобы улучшать свои продукты и обучать ИИ, и их могут читать люди. Поэтому не диктуйте личное и секретное</li>
+<li>с платным ключом, а в Великобритании, Швейцарии и странах Европейской экономической зоны и с бесплатным, Google не использует их для улучшения продуктов</li>
+<li>в любом случае Google какое-то время хранит запросы, чтобы находить нарушения своих правил</li>
+</ul>
+<p>Подробности есть в <a href="https://ai.google.dev/gemini-api/terms">условиях Gemini API</a> и <a href="https://ai.google.dev/gemini-api/docs/usage-policies">правилах проверки запросов</a>. Ключ Google даёт только тем, кому есть 18 лет.</p>
 <h2>Кому передаются данные</h2>
-<p>Только Google, на ваш собственный Диск. В приложении нет рекламы и сбора статистики. Данные не продаются, не передаются другим людям и компаниям и не используются для обучения ИИ. Если вы сами отправите отчёт о неделе, его получит то приложение, которое вы выберете.</p>
+<p>Только Google: копия записей уходит на ваш собственный Диск, а голос, если вы включили голосовой ввод, в Gemini. В приложении нет рекламы и сбора статистики. Данные не продаются и не передаются другим людям и компаниям. Разработчик не использует их для обучения ИИ. Копии с Диска в Gemini не отправляются. Если вы сами отправите отчёт о неделе, его получит то приложение, которое вы выберете.</p>
 <p>Приложение использует сервисы Google Play для входа. Как Google обращается с данными, описано в <a href="https://policies.google.com/privacy?hl=ru">его политике</a>.</p>
 <p>Данные, полученные от Google, приложение использует по <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google API Services User Data Policy</a>, включая требования Limited Use.</p>
 <h2>Как отключить и удалить</h2>
@@ -37,6 +57,7 @@
 <li>«Отключить Google Drive» в настройках останавливает копии и стирает из телефона адрес аккаунта. Уже созданные копии остаются на Диске.</li>
 <li>Копии можно удалить самому: это папка «90&nbsp;дней» на вашем Диске.</li>
 <li>Доступ приложения можно отозвать в <a href="https://myaccount.google.com/connections">аккаунте Google</a>.</li>
+<li>Голосовой ввод можно выключить в настройках. Кнопка «Удалить ключ» стирает ключ из телефона, «Удалить запись» стирает неразобранную запись голоса. Сам ключ можно удалить в <a href="https://aistudio.google.com/apikey">Google AI Studio</a>, а доступ к микрофону отозвать в настройках телефона.</li>
 <li>Если удалить приложение, записи из телефона сотрутся.</li>
 </ul>
 <h2>Связь и изменения</h2>
@@ -44,20 +65,25 @@
 <hr>
 <div lang="en" id="en">
 <h1>Privacy policy</h1>
-<p>Effective from 30/12/2026.</p>
+<p>Effective from 31/12/2026.</p>
 <h2>In short</h2>
-<p>Your entries are stored on your phone. If you choose to connect Google Drive, a copy is also stored there. The developer has no server and never receives your entries.</p>
+<p>Your entries are stored on your phone. If you choose to connect Google Drive, a copy is also stored there. If you choose to turn on voice input, recordings of your voice are sent to Google Gemini with your own key. The developer has no server and never receives your entries.</p>
 <h2>What is stored on the phone</h2>
-<p>Everything you write in the planner and your reminder settings. If Google Drive is connected: your account address, the time of the last copy and the last error.</p>
+<p>Everything you write in the planner and your reminder settings. If Google Drive is connected: your account address, the time of the last copy and the last error. If voice input is on: your Gemini key in encrypted form, your own rules, and the voice recording until you have processed or deleted it. These are not included in the Drive copy.</p>
 <h2>What the app receives from Google</h2>
 <p>Only after you sign in and grant access: your account address, to show it in the settings and use the same account again, and access to the files the app itself created in your Drive (the drive.file scope). The app cannot see your other files.</p>
 <h2>How it is used</h2>
 <p>Only to save a copy of all your entries to the “90&nbsp;дней” folder in your own Drive and to restore them. A copy is saved at most once a day if entries have changed, and also when you press the button, sign in or restore entries. The last 30 copies are kept and older ones are deleted by the app. The app does not encrypt copies itself: they are protected by your Google Account. They are sent over a secure connection.</p>
+<h2>Voice input and the microphone</h2>
+<p>Voice input is off until you add your own Google Gemini key. Until then the app does not ask for microphone access. The microphone works only while the “Слушаю” (Listening) panel is open, for up to two minutes at a time, and recording stops when you leave the app. A recording is sent to Google when you press “Готово” (Done), “Отправить” (Send) or “Повторить” (Retry).</p>
+<p>Sent to Google Gemini together with your voice: the date and the number of free slots for today and tomorrow, the names of your goals (you can turn this off), your own rules if you wrote any, and a fixed instruction on how to sort entries, which contains nothing personal. Tasks, inbox, drafts, gratitude notes and reviews are not sent. The app shows the exact list. When you add a key, the app checks it with a short question that contains none of your data.</p>
+<p>The recording is erased from the phone when you add the resulting list or delete the recording.</p>
+<p>What Google does with this data depends on your key and country. With a free key, Google may use what is sent and the replies to improve its products and train AI, and people may read them, so do not dictate anything personal or confidential. With a paid key, and in the UK, Switzerland and the European Economic Area also with a free one, Google does not use them to improve its products. In all cases Google keeps requests for some time to detect violations of its rules. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and <a href="https://ai.google.dev/gemini-api/docs/usage-policies">usage policies</a>. Google gives keys only to people aged 18 or over.</p>
 <h2>Sharing</h2>
-<p>Data is sent only to Google, to your own Drive. There are no ads and no analytics. Data is not sold, not passed to other people or companies and not used to train AI. If you choose to send a weekly report, it goes to the app you pick. The app uses Google Play services for signing in, see <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+<p>Data is sent only to Google: the copy of your entries goes to your own Drive and, if you turned on voice input, your voice goes to Gemini. There are no ads and no analytics. Data is not sold or passed to other people or companies. The developer does not use it to train AI. Copies from Drive are not sent to Gemini. If you choose to send a weekly report, it goes to the app you pick. The app uses Google Play services for signing in, see <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
 <p>The app’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Turning it off and deleting data</h2>
-<p>“Отключить Google Drive” in the settings stops the copies and erases the account address from the phone. Existing copies stay in your Drive until you delete the “90&nbsp;дней” folder. You can revoke access in your <a href="https://myaccount.google.com/connections">Google Account</a>. Deleting the app erases the entries from the phone.</p>
+<p>“Отключить Google Drive” in the settings stops the copies and erases the account address from the phone. Existing copies stay in your Drive until you delete the “90&nbsp;дней” folder. You can revoke access in your <a href="https://myaccount.google.com/connections">Google Account</a>. You can turn off voice input in the settings; “Удалить ключ” erases the key from the phone and “Удалить запись” erases an unprocessed recording. The key itself can be deleted in <a href="https://aistudio.google.com/apikey">Google AI Studio</a>, and microphone access can be revoked in the phone settings. Deleting the app erases the entries from the phone.</p>
 <h2>Contact and changes</h2>
 <p>Ask questions on the <a href="https://github.com/shahromako/days90/issues">project page on GitHub</a>. It is public, so please do not post personal data there. If this policy changes, the new version and its date will appear here.</p>
 </div>
